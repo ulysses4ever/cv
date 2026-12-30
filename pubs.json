@@ -10,7 +10,7 @@
   },
   {
     "title": "SoCal: A Language for Memory-Layout Factorization of Recursive Datatypes",
-    "authors": ["Vidush Singhal", "Mikah Kainen", "Artem Pelenitsyn", "Michael H. Borkowski", "Mike Vollmer", "Milind Kulkarni"],
+    "authors": ["Vidush Singhal", "Mikah Tal Kainen", "Logan Anderson", "Artem Pelenitsyn", "Michael Vollmer", "Michael H. Borkowski", "Milind Kulkarni"],
     "venue": "arXiv",
     "venueshort": "arXiv '26",
     "year": 2026,
