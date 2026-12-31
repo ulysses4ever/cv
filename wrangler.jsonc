@@ -1,0 +1,9 @@
+// The CV at https://cv.pelenitsyn.site: a Cloudflare Worker with nothing but
+// static files. publish.sh fills and names the directory it serves.
+{
+  "name": "cv",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "cv.pelenitsyn.site", "custom_domain": true }]
+}

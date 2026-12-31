@@ -9,7 +9,7 @@
 # `nix-build' is the other entry point; it runs `make' in the sandbox and leaves
 # the PDFs and cv.txt in ./result.
 
-.PHONY: all tex pdf teaching-first txt clean
+.PHONY: all tex pdf teaching-first txt publish clean
 
 all: pdf teaching-first txt
 
@@ -35,6 +35,11 @@ teaching-first: tex
 txt: tex
 	runhaskell ./cv2txt.hs < cv.tex > cv.txt.tmp
 	mv cv.txt.tmp cv.txt
+
+# Build with nix and put the result on https://cv.pelenitsyn.site, without GitHub.
+# The one target to run outside the nix shell.
+publish:
+	./publish.sh
 
 clean:
 	latexmk -c cv.tex

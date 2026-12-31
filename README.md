@@ -16,6 +16,20 @@ It assumes GHC has the necessary packages in its package database (the packages 
 The easiest way to set this up is probably by doing `cabal install --lib package1 package2... --package-env .` manually.
 
 
+### Publishing
+
+The CV is at <https://cv.pelenitsyn.site>, which opens [`cv.pdf`](https://cv.pelenitsyn.site/cv.pdf); [`cv-teaching-first.pdf`](https://cv.pelenitsyn.site/cv-teaching-first.pdf) and [`cv.txt`](https://cv.pelenitsyn.site/cv.txt) are next to it.
+Cloudflare serves it, so it stays up when GitHub does not.
+
+* A push to `master` publishes it: the `publish` job in [the workflow](./.github/workflows).
+* `make publish` does the same from my machine, with nothing of GitHub's, for when CI is down.
+
+Both run [`publish.sh`](./publish.sh), which checks afterwards that the live files are the ones it sent.
+A failed deploy leaves the previous version up.
+
+The same files are also in the [`cv-head` release](https://github.com/ulysses4ever/cv/releases/tag/head), for the links that already point there.
+
+
 ### Architecture
 
 I've been keeping this CV for many years as just a Latex file.
